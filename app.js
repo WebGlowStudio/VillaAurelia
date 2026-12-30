@@ -2,6 +2,9 @@ const I18N = {
   sr: {
     navAbout: "O vili", navGallery: "Galerija", navAmenities: "Sadržaji", navBooking: "Rezervacija", navLocation: "Lokacija",
     heroKicker: "Budvanska rivijera · Crna Gora",
+    lockupSub: "Sezonski i dugoročni najam",
+    scriptOasis: "Vaša privatna oaza",
+    scriptClose: "Komfor, privatnost, luksuz...",
     heroTitle: "Komfor, privatnost i luksuz nadomak plaže Jaz",
     heroLead: "Vaša privatna jadranska oaza u Budvi. Kuća od 200 m², ograđeno dvorište od 900 m² i grejani bazen za boravak tokom cele godine.",
     ctaBook: "Direktna rezervacija", ctaGallery: "Pogledaj galeriju",
@@ -55,6 +58,9 @@ const I18N = {
   en: {
     navAbout: "The villa", navGallery: "Gallery", navAmenities: "Amenities", navBooking: "Reservation", navLocation: "Location",
     heroKicker: "Budva Riviera · Montenegro",
+    lockupSub: "Seasonal & long term rent",
+    scriptOasis: "Your private oasis",
+    scriptClose: "Comfort, privacy, luxury...",
     heroTitle: "Comfort, privacy and luxury near Jaz Beach",
     heroLead: "Your private Adriatic oasis in Budva. A 200 m² house, a 900 m² enclosed garden and a heated pool for stays throughout the year.",
     ctaBook: "Direct reservation", ctaGallery: "View gallery",
