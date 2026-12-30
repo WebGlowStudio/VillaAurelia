@@ -1,0 +1,4 @@
+cand/
+*.py
+live-*.png
+.DS_Store
